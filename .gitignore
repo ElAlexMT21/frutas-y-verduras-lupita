@@ -1,0 +1,13 @@
+# Entorno virtual de Python
+backend/.venv/
+
+# Credenciales privadas
+backend/.env
+
+# Archivos temporales de Python
+backend/__pycache__/
+*.pyc
+
+# Dependencias y compilación de React
+frontend/node_modules/
+frontend/dist/
